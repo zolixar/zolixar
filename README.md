@@ -26,6 +26,10 @@ A multi-currency finance app, released on Android and the web. The iPhone app is
 A product comparison site for doors, gates and shutters sold in France. I wrote Puppeteer scrapers for six online shops, so buyers can compare up to four products side by side and request a quote.<br>
 `Next.js` `TypeScript` `Tailwind CSS` `MongoDB` `Puppeteer`
 
+**[Convertili](https://www.ameurelheni.com/projects/convertili/)** · *Chrome extension, in development*<br>
+Shows Turkish lira prices in the currencies you choose, right next to the original. It runs automatically on Trendyol, Hepsiburada, N11, Akakçe and Sahibinden, and on other shops with one click. It isn’t in the Chrome Web Store yet.<br>
+`JavaScript` `Chrome Extensions API` `Playwright` `GitHub Actions`
+
 ### What I work with
 
 <img src="https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,swift,python,fastapi,sqlite,mongodb,rust,tauri,git&amp;perline=12" alt="TypeScript, React, Next.js, Node.js, Swift, Python, FastAPI, SQLite, MongoDB, Rust, Tauri, Git" />
