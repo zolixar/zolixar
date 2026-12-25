@@ -1,18 +1,23 @@
-[![Ameur El Heni · Istanbul · Open my portfolio](gifs/istanbul.gif)](https://www.ameurelheni.com/)
+[![Ameur El Heni · Software engineering · Istanbul · Open my portfolio](gifs/istanbul.gif)](https://www.ameurelheni.com/)
 
-I’m Ameur, a software engineering student at Istanbul Atlas University. I used to design graphics for clothing. Now I build apps for iPhone, Mac and the web.
+I build apps for iPhone, Mac and the web. I started out designing graphics for clothing.
 
-I’m looking for a **full-stack, iOS or data internship**. I expect to graduate in July 2027.
+I’m in my final year of software engineering at Istanbul Atlas University. I expect to graduate in July 2027. I’m looking for an **internship in full-stack development, iOS or data**.
 
 [Portfolio](https://www.ameurelheni.com/) · [Résumé (PDF)](https://www.ameurelheni.com/cv/Ameur-El-Heni-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/ameurelheni) · [Email me](mailto:elheniameur@gmail.com)
 
-## Try a demo
+## Interactive demos
 
 <p align="center">
-  <a href="https://www.ameurelheni.com/Okuma/#looks"><img src="gifs/okuma.gif" width="420" alt="Okuma · Pick a book from the shelf"></a>
-  <a href="https://www.ameurelheni.com/Lumi/#remote"><img src="gifs/lumi.gif" width="420" alt="Lumi · Change the colour of the lights"></a>
-  <a href="https://www.ameurelheni.com/Stint/#ats-verifier"><img src="gifs/stint.gif" width="420" alt="Stint · Compare how three tools read two résumé layouts"></a>
-  <a href="https://sabit.ameurelheni.com/web/login.html#demo"><img src="gifs/sabit.gif" width="420" alt="Sabit · Choose Demo to try the sample ledger"></a>
+  <a href="https://www.ameurelheni.com/Okuma/#looks"><img src="gifs/okuma.gif" width="415" alt="Okuma · Explore the PDF and EPUB reader’s library"></a>
+  &nbsp;
+  <a href="https://www.ameurelheni.com/Lumi/#remote"><img src="gifs/lumi.gif" width="415" alt="Lumi · Adjust the lights and try Movie Mode"></a>
+</p>
+
+<p align="center">
+  <a href="https://www.ameurelheni.com/Stint/#ats-verifier"><img src="gifs/stint.gif" width="415" alt="Stint · Compare how three tools read two résumé layouts"></a>
+  &nbsp;
+  <a href="https://sabit.ameurelheni.com/web/login.html#demo"><img src="gifs/sabit.gif" width="415" alt="Sabit · Choose Demo to try the sample ledger"></a>
 </p>
 
 ## Projects
