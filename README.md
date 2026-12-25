@@ -1,39 +1,36 @@
-# Ameur El Heni
+[![Ameur El Heni · Istanbul · Open my portfolio](gifs/istanbul.gif)](https://www.ameurelheni.com/)
 
-I’m a software engineering student from Tunis, based in Istanbul. I build apps for the web, iPhone and Mac.
+I’m Ameur, a software engineering student at Istanbul Atlas University. I used to design graphics for clothing. Now I build apps for iPhone, Mac and the web.
 
-I started out designing graphics for clothing. These days I put that eye for detail to work on things like showing exactly what changed between two résumés or making a light switch feel familiar on a screen.
+I’m looking for a **full-stack, iOS or data internship**. I expect to graduate in July 2027.
 
-I’m in the final year of my B.Eng. at Istanbul Atlas University and expect to graduate in July 2027. I’m available now for a **software engineering internship** in full-stack web, iOS or data. I speak English, French and Arabic, and conversational Turkish.
+[Portfolio](https://www.ameurelheni.com/) · [Résumé (PDF)](https://www.ameurelheni.com/cv/Ameur-El-Heni-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/ameurelheni) · [Email me](mailto:elheniameur@gmail.com)
 
----
+## Try a demo
 
-### Things I've built
+<p align="center">
+  <a href="https://www.ameurelheni.com/Okuma/#looks"><img src="gifs/okuma.gif" width="420" alt="Okuma · Pick a book from the shelf"></a>
+  <a href="https://www.ameurelheni.com/Lumi/#remote"><img src="gifs/lumi.gif" width="420" alt="Lumi · Change the colour of the lights"></a>
+  <a href="https://www.ameurelheni.com/Stint/#ats-verifier"><img src="gifs/stint.gif" width="420" alt="Stint · Compare how three tools read two résumé layouts"></a>
+  <a href="https://sabit.ameurelheni.com/web/login.html#demo"><img src="gifs/sabit.gif" width="420" alt="Sabit · Choose Demo to try the sample ledger"></a>
+</p>
 
-**[Lumi](https://www.ameurelheni.com/projects/lumi/)** · [Try the lights](https://www.ameurelheni.com/Lumi/)<br>
-My LED strip accepts one Bluetooth connection at a time. I built a Mac app that matches the lights to a movie and relays commands from my iPhone, so I can still dim the room from the couch.<br>
-`Swift` `SwiftUI` `CoreBluetooth` `ScreenCaptureKit` `WidgetKit`
+## Projects
 
-**[Stint](https://www.ameurelheni.com/projects/stint/)** · [Try the résumé demo](https://www.ameurelheni.com/Stint/)<br>
-Stint shows what changed between your master résumé and the version you made for each job. Three PDF text extractors check for missing bullets and scrambled reading order.<br>
-`Next.js` `TypeScript` `FastAPI` `Typst` `SQLite` `Tauri` `SwiftUI`
+**[Okuma](https://www.ameurelheni.com/projects/okuma/)** · `SwiftUI` `TypeScript`<br>
+Open a PDF or EPUB on another device at the sentence where you stopped. In **400 tests**, three simulated devices synced their libraries even when every seventh request failed.
 
-**[Sabit](https://www.ameurelheni.com/projects/sabit/)** · [Huawei AppGallery](https://appgallery.huawei.com/app/C120299383) · [Web app](https://sabit.ameurelheni.com/)<br>
-A multi-currency finance app, released on Android and the web. The iPhone app isn’t in the App Store yet. Receipts are read on the phone, and you check the total and date before saving. Each entry keeps the last exchange rate published for its date.<br>
-`Swift` `SwiftUI` `VisionKit` `FastAPI` `PostgreSQL`
+**[Lumi](https://www.ameurelheni.com/projects/lumi/)** · [Source](https://github.com/zolixar/Lumi) · `Swift` `CoreBluetooth`<br>
+The lights behind my Mac follow the colours on screen. Lumi updates them up to **15 times a second**. I can dim them from my iPhone.
 
-**[Industrial Comparison Platform](https://www.ameurelheni.com/projects/industrial-comparison-platform/)** · *internship at SEO Locale*<br>
-A product comparison site for doors, gates and shutters sold in France. I wrote Puppeteer scrapers for six online shops, so buyers can compare up to four products side by side and request a quote.<br>
-`Next.js` `TypeScript` `Tailwind CSS` `MongoDB` `Puppeteer`
+**[Stint](https://www.ameurelheni.com/projects/stint/)** · [Source](https://github.com/zolixar/Stint) · `Next.js` `Python` `Typst`<br>
+Stint saves a résumé for each job and checks the PDF with three tools. In the two-column demo, one misses **4 of 8 bullets**.
 
-**[Convertili](https://www.ameurelheni.com/projects/convertili/)** · *Chrome extension, in development*<br>
-Shows Turkish lira prices in the currencies you choose, right next to the original. It runs automatically on Trendyol, Hepsiburada, N11, Akakçe and Sahibinden, and on other shops with one click. It isn’t in the Chrome Web Store yet.<br>
-`JavaScript` `Chrome Extensions API` `Playwright` `GitHub Actions`
+**[Sabit](https://www.ameurelheni.com/projects/sabit/)** · [Android](https://appgallery.huawei.com/app/C120299383) · [Web](https://sabit.ameurelheni.com/) · `SwiftUI` `FastAPI`<br>
+Scan a receipt on your phone and track spending in **4 currencies**. Each purchase keeps that day’s exchange rate.
 
-### What I work with
+**[Convertili](https://www.ameurelheni.com/projects/convertili/)** · `JavaScript` `Playwright`<br>
+My Chrome extension converts Turkish lira prices right on the product page. It supports **150+ currencies**.
 
-<img src="https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,swift,python,fastapi,sqlite,mongodb,rust,tauri,git&amp;perline=12" alt="TypeScript, React, Next.js, Node.js, Swift, Python, FastAPI, SQLite, MongoDB, Rust, Tauri, Git" />
-
-### Say hello
-
-[ameurelheni.com](https://www.ameurelheni.com/) · [LinkedIn](https://www.linkedin.com/in/ameurelheni) · [elheniameur@gmail.com](mailto:elheniameur@gmail.com)
+**[Industrial comparison platform](https://www.ameurelheni.com/projects/industrial-comparison-platform/)** · `Next.js` `Puppeteer` `MongoDB`<br>
+During my internship at SEO Locale, I built a catalogue of **2,702 products** from **6 French shops**. Buyers could compare four products side by side and request a quote.
